@@ -1,0 +1,9 @@
+Problem,Count,Conclusion
+Exact duplicate rows,331200,May cause train-test overlap
+Conflicting feature groups,719,Identical features have different labels
+Conflicting rows,7144,Unreliable training labels
+NaN values,1358,Require imputation
+Infinity values,4376,Require replacement
+Invalid negative values,2442948,Treat as missing where appropriate
+Constant features,8,Provide no variation
+Identical columns,14,Redundant information

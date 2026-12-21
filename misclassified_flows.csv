@@ -1,0 +1,11 @@
+Original Label,Flow Duration,Total Fwd Packets,Total Backward Packets,Flow Bytes/s,Flow Packets/s,True Class,Predicted Class,Attack Probability,Error
+Bot,171.0,1.0,1.0,70175.44,11695.906,1,0,0.050329983,False Negative
+DoS Hulk,969.0,2.0,0.0,0.0,2063.9834,1,0,0.4555136,False Negative
+DoS Hulk,3.0,4.0,0.0,2e+06,1.3333334e+06,1,0,0.72575045,False Negative
+Bot,1.020014e+06,3.0,3.0,17.646816,5.8822722,1,0,0.683187,False Negative
+DoS GoldenEye,178889.0,2.0,0.0,0.0,11.180118,1,0,0.09379197,False Negative
+BENIGN,95.0,2.0,1.0,0.0,31578.947,0,1,0.94356585,False Positive
+BENIGN,6.3092024e+07,7.0,0.0,0.0,0.11094905,0,1,0.969316,False Positive
+BENIGN,6.3148836e+07,7.0,0.0,0.0,0.11084923,0,1,0.9693634,False Positive
+BENIGN,3.035818e+06,3.0,0.0,0.0,0.98820156,0,1,0.99664754,False Positive
+BENIGN,22014.0,2.0,1.0,545.10767,136.27692,0,1,0.9757117,False Positive

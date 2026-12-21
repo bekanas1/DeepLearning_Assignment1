@@ -1,0 +1,7 @@
+Model,Parameters,Validation PR-AUC
+Logistic Regression,{'C': 0.1},0.9695271294158325
+Logistic Regression,{'C': 1.0},0.9711285452268404
+Logistic Regression,{'C': 10.0},0.9713370639035449
+Gradient Boosting,"{'max_leaf_nodes': 15, 'max_iter': 80}",0.9994702916807235
+Gradient Boosting,"{'max_leaf_nodes': 31, 'max_iter': 80}",0.999683236964622
+Gradient Boosting,"{'max_leaf_nodes': 63, 'max_iter': 80}",0.9997455558107979
